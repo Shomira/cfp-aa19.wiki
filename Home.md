@@ -1,4 +1,7 @@
- # PASOS PARA CREAR UN PROYECTO GITHUB 
+ # GIT HUB 
+***
+
+# PASOS PARA CREAR UN PROYECTO GITHUB 
 1.-Como primer paso de debe instalar git y se puede ingresar en la siguiente pagina https://git-scm.com/download/win 
 ![imagen 1](https://github.com/Shomira/cfp-aa19/blob/master/imagenes/imagen3Git.png)
 
@@ -14,7 +17,9 @@
 
  ## CREACIÓN DE REPOSITORIOS 
 Se procede a ir a al parte superior derecha se hace click en el + y se selecciona New Repository
-![](https://github.com/Shomira/cfp-aa19/blob/master/imagenes/imagen8Git.png)
+
+![](https://github.com/Shomira/cfp-aa19/blob/master/imagenes/imagen8Git.PNG)
+
 
 Seguido se procede a llenar los datos el nombre del repositorio y una descripción del mismo al cual es opcional se selecciona Public y finalmente se selecciona la opción Create Repository.
 Con eso se tiene el repositorio creado 
